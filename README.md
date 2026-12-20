@@ -34,6 +34,6 @@
 | src-scanners-internettl | Scanners | 2 | [feeds/src-scanners-internettl.txt](feeds/src-scanners-internettl.txt) |
 | src-scanners-ukr | Scanners | 17 | [feeds/src-scanners-ukr.txt](feeds/src-scanners-ukr.txt) |
 | src-scanners-unknowт | Scanners | 14 | [feeds/src-scanners-unknowт.txt](feeds/src-scanners-unknowт.txt) |
-| src-unknown | Прочее | 5 | [feeds/src-unknown.txt](feeds/src-unknown.txt) |
+| src-unknown | Прочее | 6 | [feeds/src-unknown.txt](feeds/src-unknown.txt) |
 
-🕒 Обновлено: 2026-12-17 13:33 UTC
+🕒 Обновлено: 2026-12-19 23:43 UTC
